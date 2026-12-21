@@ -1,5 +1,5 @@
 # 02 — Virtual Machine Provisioning
-
+ 
 ## Objective
 
 Provision an enterprise Linux virtual server using VMware
