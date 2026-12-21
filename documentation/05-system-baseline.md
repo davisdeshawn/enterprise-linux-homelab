@@ -92,3 +92,21 @@ persistent configuration, and a recovery snapshot.
 - System configuration baselining
 - SELinux validation
 - Virtual machine recovery planning
+
+## Supporting Evidence
+
+### Red Hat Repository Validation
+
+![Repository Validation](../screenshots/16-rhel-repository-validation.png)
+
+### System Package Updates
+
+![Package Updates](../screenshots/17-system-package-update.png)
+
+### VMware Recovery Snapshot
+
+![Baseline Snapshot](../screenshots/18-baseline-snapshot.png)
+
+### Final System Baseline Validation
+
+![Final System Validation](../screenshots/19-final-system-baseline-validation.png)
