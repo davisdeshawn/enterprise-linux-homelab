@@ -1,6 +1,6 @@
 # 01 — Host Preparation
 
-## Objective
+## Objective 
 
 Prepare a physical Windows workstation to host an enterprise
 Linux virtual machine for systems administration training
