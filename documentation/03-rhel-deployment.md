@@ -75,3 +75,17 @@ command-line boot configuration, and SELinux enforcing mode.
 - Operating system validation
 - Resource utilization monitoring
 - SELinux status verification
+
+## Supporting Evidence
+
+### Systemd Boot Target Configuration
+
+![Systemd Boot Target](../screenshots/12-systemd-boot-target-configuration.png)
+
+### Command-Line Environment Validation
+
+![CLI Validation](../screenshots/13-rhel-cli-environment-validation.png)
+
+### Hostname Configuration
+
+![Hostname Configuration](../screenshots/14-hostname-configuration.png)
