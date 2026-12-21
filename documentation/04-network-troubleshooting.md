@@ -75,3 +75,17 @@ connectivity through multiple diagnostic methods.
 - DNS troubleshooting
 - ICMP connectivity testing
 - HTTPS connectivity validation
+
+## Supporting Evidence
+
+### NAT Network Configuration
+
+![NAT Configuration](../screenshots/09-nat-network-configuration.png)
+
+### Network Configuration Validation
+
+![Network Validation](../screenshots/10-network-configuration-validation.png)
+
+### Internet Connectivity Validation
+
+![Internet Connectivity](../screenshots/15-internet-connectivity-validation.png)
