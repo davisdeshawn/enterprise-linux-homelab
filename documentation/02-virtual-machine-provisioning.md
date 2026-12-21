@@ -71,3 +71,9 @@ supporting enterprise Linux administration exercises.
 - Virtual storage provisioning
 - Virtual network configuration
 - Enterprise infrastructure deployment
+
+## Supporting Evidence
+
+### VMware Network Adapter Configuration
+
+![VMware NAT Configuration](../screenshots/09-nat-network-configuration.png)
