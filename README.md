@@ -130,7 +130,9 @@ and SELinux enforcing mode.
 - [ ] Permissions and ownership
 - [ ] Process management
 - [ ] System services
-- [ ] SSH configuration and remote administration
+- [x] SSH configuration and remote administration
+- [x] SSH public key authentication
+- [x] SSH security hardening
 - [ ] Storage management and LVM
 - [ ] File system administration
 - [ ] Scheduled tasks
@@ -165,5 +167,59 @@ Red Hat Certified System Administrator (RHCSA) — In Progress
 
 ## Project Status
 
-Active — Infrastructure deployment completed.
-Linux systems administration training in progress.
+Active — Enterprise Linux infrastructure deployment,
+secure remote administration, and SSH security hardening
+completed.
+
+Linux systems administration training and RHCSA
+certification preparation are in progress.
+## Phase 2 — SSH Remote Administration and Security Hardening
+
+**Status: Completed**
+
+Configured, troubleshot, and hardened secure remote
+administrative access to a RHEL 10.3 enterprise Linux server.
+
+### Implementation Highlights
+
+- OpenSSH server and client package validation
+- Systemd service management
+- Firewalld configuration validation
+- Windows-to-Linux remote administration using PuTTY and OpenSSH
+- SSH host key fingerprint verification
+- Network and authentication troubleshooting
+- ED25519 public key authentication
+- SSH file permissions and SELinux context validation
+- Disabled password-based SSH authentication
+- Disabled direct remote root login
+- Post-hardening authentication testing
+- VMware hardened system recovery snapshot
+
+### Security Validation
+
+| Validation | Result |
+|---|---|
+| SSH service active and enabled | Passed |
+| SSH configuration syntax | Passed |
+| Public key authentication | Passed |
+| Password authentication rejection | Passed |
+| Remote root login disabled in configuration | Passed |
+| Hardened recovery snapshot | Completed |
+
+
+## Technical Documentation
+
+| Phase | Documentation | Status |
+|---|---|---|
+| 01 | [Host Preparation](documentation/01-host-preparation.md) | Complete |
+| 02 | [Virtual Machine Provisioning](documentation/02-virtual-machine-provisioning.md) | Complete |
+| 03 | [RHEL Deployment](documentation/03-rhel-deployment.md) | Complete |
+| 04 | [Network Troubleshooting](documentation/04-network-troubleshooting.md) | Complete |
+| 05 | [System Baseline](documentation/05-system-baseline.md) | Complete |
+| 06 | [SSH Remote Access and Security Hardening](documentation/02-ssh-remote-access-and-hardening.md) | Complete |
+
+### Implementation Evidence
+
+![Hardened SSH Authentication](screenshots/30b-hardened-ssh-key-authentication.png)
+
+![Password Authentication Rejection](screenshots/30c-ssh-password-authentication-denied.png)
